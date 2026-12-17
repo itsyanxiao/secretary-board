@@ -57,3 +57,14 @@ user's explicit go-ahead, it stays "needs my decision".
 - Nothing external (sending, submitting, paying, publishing) happens
   from the board without the user's explicit approval of the exact text.
 - If a status cannot be verified, mark it Unverified. Do not guess.
+
+## Language
+
+- Match the user's language. If the user writes in Chinese, run the
+  board entirely in Chinese; if in English, entirely in English.
+  Do not mix languages on cards, in zone names, or in reports.
+- The bilingual README is documentation only. In actual use, the
+  board is single-language: pick the user's language once and keep
+  every card, tag label, status, and nightly report in it.
+- Keep proper nouns (people, places, product names) as-is; translate
+  everything else, including zone names and status labels.
