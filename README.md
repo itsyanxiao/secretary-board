@@ -1,6 +1,20 @@
 # Secretary Board — an open-loops board for a personal AI agent
 # 秘书式看板 — 给个人 AI 助手用的开放项看板
 
+**Built for P-types / ENFPs.** If you have more ideas than follow-through,
+start five things and finish none, and forget an open loop the moment a new
+one opens — this board is for you. The bottleneck for P-types / ENFPs is
+rarely perseverance; it's starting, and keeping every open loop visible
+without holding it all in your head. So the system holds it for you: one
+visual board, maintained by your AI secretary, that watches every open loop
+so your brain doesn't have to.
+
+**这是给 P 人 / ENFP 的看板。** 如果你想法很多、开了五件事一件没收尾、
+新念头一来就把旧的未闭环事项忘光——这个看板就是为你做的。P 人 / ENFP
+卡的通常不是毅力，是启动，以及把所有 open loops 都记在脑子里。所以让
+系统替你记：一块视觉化看板，由你的 AI 秘书维护，盯住每一个未闭环
+事项，你的脑子不用再当硬盘。
+
 My AI assistant got very good at reminding me. That became the problem.
 Every chat pushed its own list of "important things" at me, all in text.
 The more complete the information got, the longer the lists got — and my
